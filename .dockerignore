@@ -1,0 +1,40 @@
+# Node
+node_modules
+client/node_modules
+npm-debug.log
+yarn-error.log
+
+# Build artifacts
+client/build
+client/dist
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Git
+.git
+.gitignore
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# CI/CD
+.github
+
+# Docs
+README.md
+DEPLOY.md
+*.md
+
+# OS/editor
+.DS_Store
+.vscode
+.idea
+
+# Logs
+*.log
+logs
